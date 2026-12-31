@@ -1,0 +1,7 @@
+{% load static %}<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Alphys WebDev Solution{% endblock %}</title><meta name="description" content="{% block meta %}Websites, online shops and business systems for Ghanaian businesses and startups.{% endblock %}">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/style.css' %}"><link rel="icon" href="{% static 'images/logo/icon.png' %}"></head>
+<body>{% include 'includes/navbar.html' %}{% if messages %}<div class="container">{% for m in messages %}<p class="card">{{m}}</p>{% endfor %}</div>{% endif %}
+<main>{% block content %}{% endblock %}</main>{% include 'includes/footer.html' %}{% include 'includes/whatsapp.html' %}
+<script src="{% static 'js/main.js' %}"></script></body></html>

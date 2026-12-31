@@ -1,0 +1,4 @@
+{% extends 'base.html' %}{% load static %}{% block title %}Portfolio | Alphys WebDev Solution{% endblock %}{% block content %}
+<section class="section container"><p class="label">OUR WORK</p><h1>Portfolio</h1><p><a href="?">All</a> | <a href="?category=website">Websites</a> | <a href="?category=ecommerce">E-commerce</a> | <a href="?category=system">Systems</a> | <a href="?category=branding">Branding</a></p>
+<div class="grid">{% for p in projects %}<article class="card">{% if p.cover_image %}<img src="{{p.cover_image.url}}" style="width:100%;border-radius:14px">{% endif %}<h3>{{p.title}}</h3><p>{{p.short_description}}</p><a href="{{p.get_absolute_url}}">View Case Study →</a></article>{% empty %}<p>Add projects in Django Admin.</p>{% endfor %}</div></section>
+{% endblock %}

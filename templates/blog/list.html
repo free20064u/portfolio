@@ -1,0 +1,4 @@
+{% extends 'base.html' %}{% load static %}{% block title %}Blog | Alphys WebDev Solution{% endblock %}{% block content %}
+<section class="section container"><p class="label">INSIGHTS</p><h1>Insights for Growing Businesses</h1><div class="grid">
+{% for post in posts %}<article class="card"><p class="label">{{post.category}}</p><h3>{{post.title}}</h3><p>{{post.excerpt}}</p><a href="{{post.get_absolute_url}}">Read Article →</a></article>{% empty %}<p>Add blog posts in Django Admin.</p>{% endfor %}</div></section>
+{% endblock %}

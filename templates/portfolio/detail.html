@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% load static %}{% block title %}Case Study | Alphys WebDev Solution{% endblock %}{% block content %}
+<section class="section container"><p class="label">{{project.get_category_display}}</p><h1>{{project.title}}</h1><p>{{project.short_description}}</p>
+{% if project.cover_image %}<img src="{{project.cover_image.url}}" style="width:100%;border-radius:20px">{% endif %}
+<h2>The Challenge</h2><p>{{project.challenge}}</p><h2>The Solution</h2><p>{{project.solution}}</p><h2>Key Features</h2><ul>{% for f in project.feature_list %}<li>{{f}}</li>{% endfor %}</ul>
+{% if project.website_url %}<p><a class="btn" href="{{project.website_url}}" target="_blank">Visit Website</a></p>{% endif %}</section>
+{% endblock %}

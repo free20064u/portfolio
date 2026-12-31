@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% load static %}{% block title %}Packages | Alphys WebDev Solution{% endblock %}{% block content %}
+<section class="section container"><p class="label">PACKAGES</p><h1>Choose a Starting Point</h1><p>No public prices. Every package is customised after a short discussion.</p>
+<div class="grid"><div class="card"><h3>Starter</h3><p><strong>Business Website</strong></p><ul><li>5-7 pages</li><li>Mobile design</li><li>Contact/quote form</li><li>WhatsApp button</li><li>Basic SEO</li></ul><a class="btn" href="{% url 'contact' %}">Request Starter Quote</a></div>
+<div class="card"><h3>Growth ⭐</h3><p><strong>Shop / Business System</strong></p><ul><li>Everything in Starter</li><li>E-commerce or POS/inventory</li><li>Mobile Money</li><li>Admin + staff roles</li><li>Training</li></ul><a class="btn" href="{% url 'contact' %}">Request Growth Quote</a></div>
+<div class="card"><h3>Premium</h3><p><strong>Custom Web App</strong></p><ul><li>Custom Django app</li><li>User accounts</li><li>Dashboards/reports</li><li>APIs</li><li>Priority support</li></ul><a class="btn" href="{% url 'contact' %}">Request Premium Quote</a></div></div></section>
+{% endblock %}
